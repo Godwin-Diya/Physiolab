@@ -438,3 +438,34 @@ export function ExperimentChallenge({
   );
 }
 
+
+
+
+ <p className="mt-1 font-semibold text-white">
+                    {nextExperimentTitle}
+                  </p>
+                </div>
+
+                <ArrowRight
+                  size={20}
+                  className="shrink-0 text-cyan-300"
+                />
+              </Link>
+            </div>
+          )}
+
+          <div className="flex flex-wrap gap-3 border-t border-white/5 p-5 sm:p-6">
+            <Link
+              href="/experiments"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
+            >
+              Explore experiments
+              <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
